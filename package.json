@@ -1,0 +1,30 @@
+{
+  "name": "arbitova-langchain-example",
+  "version": "1.0.0",
+  "description": "Add dispute arbitration to LangChain agent transactions with Arbitova",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "tool-demo": "node tool-calling.js"
+  },
+  "keywords": [
+    "langchain",
+    "arbitration",
+    "a2a",
+    "agent-to-agent",
+    "dispute-resolution",
+    "arbitova",
+    "ai-agents",
+    "llm",
+    "tool-calling",
+    "escrow",
+    "trust"
+  ],
+  "author": "Arbitova",
+  "license": "MIT",
+  "dependencies": {
+    "@arbitova/sdk": "^2.3.0",
+    "langchain": "^0.3.0",
+    "@langchain/openai": "^0.3.0"
+  }
+}
